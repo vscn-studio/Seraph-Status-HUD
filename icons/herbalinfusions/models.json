@@ -1,0 +1,117 @@
+{
+  "wilddaisy": [
+    "game:shapes/item/food/bread/ryebread.json",
+    "game:textures/block/plant/potted/wilddaisy.png"
+  ],
+  "horsetail": [
+    "game:shapes/item/medicine/bandage.json",
+    "game:textures/block/plant/potted/horsetail.png"
+  ],
+  "cowparsley": [
+    "game:shapes/item/bag/basket.json",
+    "game:shapes/item/food/fruit/redcurrant.json"
+  ],
+  "heather": [
+    "game:shapes/entity/animal/mammal/fox/fox-male.json",
+    "game:textures/block/plant/potted/heather.png"
+  ],
+  "mugwort": [
+    "game:shapes/entity/animal/mammal/wolf/eurasian-adult.json"
+  ],
+  "catmint": [
+    "game:shapes/entity/animal/mammal/hare/european-male.json"
+  ],
+  "goldenpoppy": [
+    "game:shapes/item/tool/pickaxe-iron.json"
+  ],
+  "cornflower": [
+    "game:shapes/item/resource/feather-chicken.json"
+  ],
+  "edelweiss": [
+    "game:shapes/entity/animal/mammal/bear/brown-adult.json"
+  ],
+  "licorice": [
+    "game:shapes/item/ore/rich/nativecopper.json",
+    "game:shapes/item/ore/rich/quartz_nativegold.json"
+  ],
+  "fennel": [
+    "game:shapes/item/food/vegetable/carrot.json",
+    "game:shapes/item/food/vegetable/fennel.json"
+  ],
+  "resin": [
+    "game:shapes/entity/humanoid/seraph/armor/plate/head-iron.json",
+    "game:shapes/item/resin.json"
+  ],
+  "mushroom": [
+    "game:shapes/block/clay/lootvessel.json",
+    "game:shapes/item/ore/rich/quartz_nativegold.json"
+  ],
+  "wood-oak": [
+    "game:shapes/item/food/bread/ryebread.json",
+    "game:shapes/item/oakbark.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-birch": [
+    "game:shapes/entity/animal/mammal/hare/european-male.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-maple": [
+    "game:shapes/item/medicine/bandage.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-acacia": [
+    "game:shapes/item/bag/basket.json",
+    "game:shapes/item/food/fruit/blueberry.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-baldcypress": [
+    "game:shapes/entity/animal/mammal/fox/fox-male.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-redwood": [
+    "game:shapes/entity/animal/mammal/bear/brown-adult.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-ebony": [
+    "game:shapes/entity/animal/mammal/wolf/eurasian-adult.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-walnut": [
+    "game:shapes/item/resource/feather-chicken.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-purpleheart": [
+    "game:shapes/item/tool/pickaxe-iron.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-pine": [
+    "game:shapes/block/clay/bowl-ground.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-kapok": [
+    "game:shapes/entity/animal/mammal/hare/european-male.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "wood-larch": [
+    "game:shapes/entity/animal/mammal/wolf/eurasian-adult.json",
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "round": [
+    "herbalinfusions:shapes/block/tankard.json"
+  ],
+  "drunk": [
+    "herbalinfusions:shapes/block/tankard.json"
+  ],
+  "drunk-deep": [
+    "herbalinfusions:shapes/block/tankard.json"
+  ],
+  "tea-alert": [
+    "herbalinfusions:shapes/block/clayteapot.json",
+    "game:textures/block/plant/potted/catmint.png"
+  ],
+  "badge-barrel": [
+    "game:shapes/block/wood/barrel/closed.json"
+  ],
+  "badge-boon": [],
+  "badge-warning": []
+}

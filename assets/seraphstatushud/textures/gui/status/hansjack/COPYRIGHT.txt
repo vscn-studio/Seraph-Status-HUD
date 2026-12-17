@@ -1,0 +1,8 @@
+Original pixel artwork by HansJack is provided under CC0 1.0.
+The anemia, bone-weakness and ketosis icons use Vintage Story 1.22.7 item models and textures.
+The dark-adaptation eyes reference the Seraph eye model and palette.
+The warning marker is based on ch4Ver's MIT-licensed artwork.
+CC0 applies only to original HansJack artwork.
+See THIRD-PARTY-NOTICES/CC0-1.0.txt and Status-Icons-MIT.txt.
+Source illustrations: icons/status/HansJack/svg/.
+Model paths and per-file licenses, dimensions and hashes are in attribution.json and models.json.

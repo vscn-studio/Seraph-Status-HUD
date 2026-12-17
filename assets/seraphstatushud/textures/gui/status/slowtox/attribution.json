@@ -1,0 +1,60 @@
+{
+  "author": "HansJack",
+  "license": "See COPYRIGHT.txt",
+  "files": [
+    {
+      "file": "drunk-light.png",
+      "label": "微醺",
+      "source": "icons/status/slowtox/svg/drunk-light.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "6523781be66a11b819d70a9b9f94d4ced6fec0e0f553fd909e3f04ad8f619ffd",
+      "sha256": "1028beff5cb31e7270223af5273c1c355cf48064af1e9feecf6ab4c01ad3d476"
+    },
+    {
+      "file": "drunk-medium.png",
+      "label": "醉酒",
+      "source": "icons/status/slowtox/svg/drunk-medium.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "5d4daa03285e2e48d2a64283ac7a43dcda64385ba331c538f5f48e94881383b8",
+      "sha256": "32204fbd75e124d47a33bbba9fdcbc4aa74f88010d27cd0f71042882ed0c65c4"
+    },
+    {
+      "file": "overintoxicated.png",
+      "label": "过量饮酒",
+      "source": "icons/status/slowtox/svg/overintoxicated.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "c0b475b72dcb39107fc8d984f8fa1958f22da813106bdcc3c0f3982747acf14a",
+      "sha256": "274e1d795ca463ec5742ccab978caa58cb275a9cf52ff6127c51b1bc1a74d2f6"
+    },
+    {
+      "file": "benefit.png",
+      "label": "酒精增益",
+      "source": "icons/status/slowtox/svg/benefit.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "1a48e2ded413281fc6363ba278a865742b20104617a3d64e7a0a49022bf29e50",
+      "sha256": "0f9b73e98b6885827a2cd4ad166b3103ef9a5cd3ba2435cbafa3892c678bbd52"
+    },
+    {
+      "file": "penalty.png",
+      "label": "酒精减速",
+      "source": "icons/status/slowtox/svg/penalty.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "b2ad4d47144cc154e07f8ba5e32e4794adf405f67e3a31c52da7e4e8d23690b9",
+      "sha256": "58035a663265fad366b77f6c76101759d7712c1568ee35f4cad0a770574ba051"
+    },
+    {
+      "file": "abstinence.png",
+      "label": "停饮期 · 酒精耐受",
+      "source": "icons/status/slowtox/svg/abstinence.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "c6009395a79fc6eb1acd7675afe302f3255bdc91a9536714fe768c2ca40b0c71",
+      "sha256": "1dddab9d333725062d7463e091db811aca454e8192646f960fbe21c510ee773f"
+    }
+  ]
+}

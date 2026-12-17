@@ -1,0 +1,130 @@
+{
+  "wilddaisy": [
+    "耐饥",
+    "buff"
+  ],
+  "horsetail": [
+    "疗愈",
+    "buff"
+  ],
+  "cowparsley": [
+    "采集丰收",
+    "buff"
+  ],
+  "heather": [
+    "隐匿",
+    "buff"
+  ],
+  "mugwort": [
+    "强劲",
+    "buff"
+  ],
+  "catmint": [
+    "轻盈",
+    "buff"
+  ],
+  "goldenpoppy": [
+    "强力采掘",
+    "buff"
+  ],
+  "cornflower": [
+    "专注",
+    "buff"
+  ],
+  "edelweiss": [
+    "强健",
+    "buff"
+  ],
+  "licorice": [
+    "矿运",
+    "buff"
+  ],
+  "fennel": [
+    "丰穰",
+    "buff"
+  ],
+  "resin": [
+    "坚固",
+    "buff"
+  ],
+  "mushroom": [
+    "寻宝",
+    "buff"
+  ],
+  "wood-oak": [
+    "醇厚",
+    "buff"
+  ],
+  "wood-birch": [
+    "轻步",
+    "buff"
+  ],
+  "wood-maple": [
+    "甘甜",
+    "buff"
+  ],
+  "wood-acacia": [
+    "大地恩赐",
+    "buff"
+  ],
+  "wood-baldcypress": [
+    "沼泽气息",
+    "buff"
+  ],
+  "wood-redwood": [
+    "健壮",
+    "buff"
+  ],
+  "wood-ebony": [
+    "暗劲",
+    "buff"
+  ],
+  "wood-walnut": [
+    "沉稳",
+    "buff"
+  ],
+  "wood-purpleheart": [
+    "强韧",
+    "buff"
+  ],
+  "wood-pine": [
+    "饥饿加剧",
+    "bad"
+  ],
+  "wood-kapok": [
+    "头重脚轻",
+    "bad"
+  ],
+  "wood-larch": [
+    "气味暴露",
+    "bad"
+  ],
+  "round": [
+    "欢聚一堂",
+    "buff"
+  ],
+  "drunk": [
+    "醉酒",
+    "bad"
+  ],
+  "drunk-deep": [
+    "深度醉酒",
+    "bad"
+  ],
+  "tea-alert": [
+    "茶饮提神",
+    "buff"
+  ],
+  "badge-barrel": [
+    "木桶角标",
+    "badge"
+  ],
+  "badge-boon": [
+    "增益角标",
+    "badge"
+  ],
+  "badge-warning": [
+    "警告角标",
+    "badge"
+  ]
+}

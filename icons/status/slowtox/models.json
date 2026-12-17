@@ -1,0 +1,24 @@
+{
+  "drunk-light": [
+    "game:shapes/block/clay/jug.json",
+    "game:textures/block/clay/hardened/orange.png"
+  ],
+  "drunk-medium": [
+    "herbalinfusions/drunk.svg"
+  ],
+  "overintoxicated": [
+    "herbalinfusions/drunk-deep.svg"
+  ],
+  "benefit": [
+    "game:shapes/block/clay/jug.json",
+    "game:textures/block/clay/hardened/orange.png",
+    "herbalinfusions/badge-boon.svg"
+  ],
+  "penalty": [
+    "herbalinfusions/wood-kapok.svg"
+  ],
+  "abstinence": [
+    "game:shapes/block/clay/jug.json",
+    "game:textures/block/clay/hardened/orange.png"
+  ]
+}

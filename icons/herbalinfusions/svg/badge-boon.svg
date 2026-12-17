@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" shape-rendering="crispEdges">
+  <title>增益角标</title>
+  <g id="boon">
+    <path fill="#0d0e0e" d="M36 28h5v1h-5ZM35 29h1v1h-1ZM41 29h1v1h-1ZM35 30h1v1h-1ZM41 30h1v1h-1ZM35 31h1v1h-1ZM41 31h1v1h-1ZM32 32h4v1h-4ZM41 32h4v1h-4ZM31 33h1v1h-1ZM45 33h1v1h-1ZM31 34h1v1h-1ZM45 34h1v1h-1ZM31 35h1v1h-1ZM45 35h1v1h-1ZM31 36h1v1h-1ZM45 36h1v1h-1ZM31 37h1v1h-1ZM45 37h1v1h-1ZM32 38h4v1h-4ZM41 38h4v1h-4ZM35 39h1v1h-1ZM41 39h1v1h-1ZM35 40h1v1h-1ZM41 40h1v1h-1ZM35 41h1v1h-1ZM41 41h1v1h-1ZM36 42h5v1h-5Z"/>
+    <path fill="#426e30" d="M40 30h1v1h-1ZM44 34h1v1h-1ZM44 35h1v1h-1ZM44 36h1v1h-1ZM33 37h1v1h-1ZM40 37h5v1h-5ZM40 38h1v1h-1ZM40 39h1v1h-1ZM40 40h1v1h-1ZM37 41h4v1h-4Z"/>
+    <path fill="#5b9236" d="M39 30h1v1h-1ZM43 34h1v1h-1ZM43 35h1v1h-1ZM33 36h1v1h-1ZM39 36h5v1h-5ZM39 37h1v1h-1ZM39 38h1v1h-1ZM39 39h1v1h-1ZM37 40h3v1h-3Z"/>
+    <path fill="#73a946" d="M37 30h2v1h-2ZM37 31h4v1h-4ZM37 32h4v1h-4ZM37 33h5v1h-5ZM33 34h10v1h-10ZM33 35h10v1h-10ZM34 36h5v1h-5ZM34 37h5v1h-5ZM36 38h3v1h-3ZM37 39h2v1h-2Z"/>
+    <path fill="#91bb62" d="M36 29h5v1h-5ZM32 33h4v1h-4ZM42 33h3v1h-3ZM32 34h1v1h-1ZM32 35h1v1h-1ZM32 36h1v1h-1ZM32 37h1v1h-1ZM36 39h1v1h-1ZM36 40h1v1h-1ZM36 41h1v1h-1Z"/>
+    <path fill="#a2c877" d="M36 30h1v1h-1ZM36 31h1v1h-1ZM36 32h1v1h-1ZM36 33h1v1h-1Z"/>
+  </g>
+</svg>

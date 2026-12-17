@@ -1,0 +1,33 @@
+{
+  "author": "HansJack",
+  "license": "See COPYRIGHT.txt",
+  "files": [
+    {
+      "file": "rescuable.png",
+      "label": "倒地 · 可救援",
+      "source": "icons/status/downed/svg/rescuable.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "8eeddaee4c83ea5ecb12cf619e02444a0afadd288bd462f33db6d2d88449dbf5",
+      "sha256": "5d97c3ff03c212c1bb6ce34ee08507d853b0c5f739aa67dc05eadacbb8c3d0b4"
+    },
+    {
+      "file": "near-death.png",
+      "label": "濒死",
+      "source": "icons/status/downed/svg/near-death.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "8703cd09144b669ae23b78fa9f18d2b5bafaeb56808003a3ac882b3381deb266",
+      "sha256": "f4f82262361f7b542278f80bbb5bb22708bf92cc2d16f7d8fc3a2f280d3dd01e"
+    },
+    {
+      "file": "passed-out.png",
+      "label": "失去行动能力",
+      "source": "icons/status/downed/svg/passed-out.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "c3f589544964630e9eaa09a13d0a0d40672549822c29b9505c3dbfad212719df",
+      "sha256": "df1a89555f27adf8049feb88c636bc6ad97b5c409d6c5f62adf7e59391d3dd8c"
+    }
+  ]
+}

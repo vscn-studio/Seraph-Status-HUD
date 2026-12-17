@@ -1,0 +1,22 @@
+bin/
+obj/
+artifacts/
+.vs/
+*.user
+*.zip
+AGENTS.md
+node_modules/
+
+*.binlog
+
+# Local editor, OS and temporary files
+.idea/
+.vscode/
+*.suo
+*.tmp
+*.bak
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+Desktop.ini

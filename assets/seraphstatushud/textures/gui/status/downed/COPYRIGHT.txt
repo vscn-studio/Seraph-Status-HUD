@@ -1,0 +1,5 @@
+Icon compositions by HansJack. Source paths are recorded in models.json.
+Game-derived art retains the rights of Anego Studios (Vintage Story 1.22.7)
+and the respective authors. Shared artwork from this HUD's Herbal Infusions
+set is credited in THIRD-PARTY-NOTICES/herbalinfusions/CREDITS.txt.
+For ch4Ver markers see THIRD-PARTY-NOTICES/Status-Icons-MIT.txt.

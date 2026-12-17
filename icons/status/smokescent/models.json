@@ -1,0 +1,14 @@
+{
+  "campfire": [
+    "game:shapes/block/wood/firepit/lit-normal.json",
+    "herbalinfusions/tea-alert.svg#steam"
+  ],
+  "smoky": [
+    "herbalinfusions/wood-larch.svg",
+    "herbalinfusions/tea-alert.svg#steam"
+  ],
+  "meat-scent": [
+    "game:shapes/item/food/meat/red.json",
+    "herbalinfusions/wood-larch.svg#scent"
+  ]
+}

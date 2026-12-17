@@ -1,0 +1,77 @@
+{
+  "author": "HansJack",
+  "copyright": "See individual files",
+  "license": "See COPYRIGHT.txt",
+  "files": [
+    {
+      "file": "anemia.png",
+      "label": "营养相关贫血趋势 · 红肉",
+      "source": "icons/status/HansJack/svg/anemia.svg",
+      "author": "HansJack",
+      "copyright": "© HansJack, Anego Studios and ch4Ver",
+      "license": "Mixed (see COPYRIGHT.txt)",
+      "width": 48,
+      "height": 48,
+      "modified": true,
+      "note": "Unmodified Vintage Story raw red-meat model and the shared warning marker.",
+      "sourceSha256": "abf988818829c3fee58eacbae2b1ded27b13add439861d7e5836ca6a23e1b0e8",
+      "sha256": "9194991eec950f5d0dd0a6247f164bc85fc0af97526252494299245d50ece6c0"
+    },
+    {
+      "file": "bone-weakness.png",
+      "label": "骨骼支持不足",
+      "source": "icons/status/HansJack/svg/bone-weakness.svg",
+      "author": "HansJack",
+      "copyright": "© HansJack, Anego Studios and ch4Ver",
+      "license": "Mixed (see COPYRIGHT.txt)",
+      "width": 48,
+      "height": 48,
+      "modified": true,
+      "note": "Unmodified Vintage Story bone model and the shared warning marker.",
+      "sourceSha256": "baf92c5f4456e1d0d8a2919abafb83800d78a9f7b55431b06bc05fd098889c3d",
+      "sha256": "4a5280a8deea38802dcf0c4e855c2b7833d8c88205d3bbff9857c78c234750f8"
+    },
+    {
+      "file": "dark-adaptation-close.png",
+      "label": "暗适应中 · 闭眼",
+      "source": "icons/status/HansJack/svg/dark-adaptation-close.svg",
+      "author": "HansJack",
+      "copyright": "© HansJack",
+      "license": "CC0",
+      "width": 48,
+      "height": 48,
+      "modified": false,
+      "note": "Original pixel illustration.",
+      "sourceSha256": "12db2729e02245c1018953668e80db821adf701e2dbb0ff72cfcdd6b9e4ba800",
+      "sha256": "f31c6de32f8a22b8fa9f9b2df5874b4ae514d1052022c75d6bce4e6dca01d526"
+    },
+    {
+      "file": "dark-adaptation-open.png",
+      "label": "暗适应完成 · 睁眼",
+      "source": "icons/status/HansJack/svg/dark-adaptation-open.svg",
+      "author": "HansJack",
+      "copyright": "© HansJack",
+      "license": "CC0",
+      "width": 48,
+      "height": 48,
+      "modified": false,
+      "note": "Original pixel illustration.",
+      "sourceSha256": "99326efff21f37f2d6f2fbc40e7f4a8ab464c1e7649146f64a3d86dbbf01de73",
+      "sha256": "b9bf4f32dba669e6788b7817ac2061555d9c9564cadc7a24b2b14911cba1df00"
+    },
+    {
+      "file": "ketosis.png",
+      "label": "酮症 · 动物脂肪",
+      "source": "icons/status/HansJack/svg/ketosis.svg",
+      "author": "HansJack",
+      "copyright": "© HansJack, Anego Studios and ch4Ver",
+      "license": "Mixed (see COPYRIGHT.txt)",
+      "width": 48,
+      "height": 48,
+      "modified": true,
+      "note": "Unmodified Vintage Story animal-fat model and the shared warning marker.",
+      "sourceSha256": "c04f7c0e7562b04469f88d0f9bd40fbf84bc945438afae39a7e0bf21fbfd002d",
+      "sha256": "2877fb423afb3da21c064f14a06814f3d1aa8cbac17f4a0f2cdd4d4f044f2919"
+    }
+  ]
+}

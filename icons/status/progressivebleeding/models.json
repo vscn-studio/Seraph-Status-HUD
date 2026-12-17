@@ -1,0 +1,14 @@
+{
+  "light": [
+    "herbalinfusions/horsetail.svg#bandage-0",
+    "herbalinfusions/badge-warning.svg"
+  ],
+  "moderate": [
+    "herbalinfusions/horsetail.svg#bandage-0",
+    "herbalinfusions/badge-warning.svg"
+  ],
+  "heavy": [
+    "herbalinfusions/horsetail.svg#bandage-0",
+    "herbalinfusions/badge-warning.svg"
+  ]
+}

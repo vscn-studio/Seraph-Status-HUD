@@ -1,0 +1,33 @@
+{
+  "author": "HansJack",
+  "license": "See COPYRIGHT.txt",
+  "files": [
+    {
+      "file": "campfire.png",
+      "label": "篝火烟气",
+      "source": "icons/status/smokescent/svg/campfire.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "fe08d0936457c9042daf94b783c85d705ebd10ac47290917d265b46ab65e4c42",
+      "sha256": "fadbdc488a29d17c12b70c287d7ffd9a346b95fbdad266658d2e96c759e27c9d"
+    },
+    {
+      "file": "smoky.png",
+      "label": "烟雾暴露",
+      "source": "icons/status/smokescent/svg/smoky.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "b4ff8074f3f97347a3307d1df2de989d1ddb161134356df0f7699b963150f43f",
+      "sha256": "952508e04e44e28176a25c9dfe3cac2109d4782bb89ce2fe3602dd9975b84886"
+    },
+    {
+      "file": "meat-scent.png",
+      "label": "肉味吸引",
+      "source": "icons/status/smokescent/svg/meat-scent.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "bce0af558aa0b88a592a258274556f477dd13322a8e0d41a6428bc37eb4225d6",
+      "sha256": "915d514aedc394431e6c9e0bd99c1c1460b226cd4bdd00b853fd526ace454bb0"
+    }
+  ]
+}

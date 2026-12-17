@@ -1,0 +1,33 @@
+{
+  "author": "HansJack",
+  "license": "See COPYRIGHT.txt",
+  "files": [
+    {
+      "file": "light.png",
+      "label": "轻度出血",
+      "source": "icons/status/progressivebleeding/svg/light.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "10a0cbcf0bdbd22607104037a0ac3252672f1e35e857e4cba53fdb002515ce64",
+      "sha256": "f3001595914aed023f94f4be07917280abfd494786fff8f26dea9504107e8935"
+    },
+    {
+      "file": "moderate.png",
+      "label": "中度出血",
+      "source": "icons/status/progressivebleeding/svg/moderate.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "a740818a214553371f140237d1134ee42b34e83aada0dc90311388ea55d6e1e9",
+      "sha256": "41c49589ac4451199e7a115ad3969eb7061524addeb3b65747648bbcac1e628a"
+    },
+    {
+      "file": "heavy.png",
+      "label": "重度出血",
+      "source": "icons/status/progressivebleeding/svg/heavy.svg",
+      "width": 48,
+      "height": 48,
+      "sourceSha256": "a01316bb9ef7fc9b032ffb7644faefeae13987453835080f9ff50217d8e5472a",
+      "sha256": "41cd7cbae54eb2e39b5b78b8fc2bd7cc999a2050ba7e3c77724d4f5b5d7c77e4"
+    }
+  ]
+}

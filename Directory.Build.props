@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Version>1.0.0</Version>
+    <Authors>HansJack</Authors>
+    <Product>Seraph Status HUD</Product>
+    <VsGamePath Condition="'$(VsGamePath)' == ''">$(MSBuildThisFileDirectory)../vs_client_linux-x64_1.22.7/vintagestory</VsGamePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(VsGamePath)/VintagestoryAPI.dll" Private="false" />
+    <Reference Include="$(VsGamePath)/Lib/cairo-sharp.dll" Private="false" />
+    <Reference Include="$(VsGamePath)/Mods/VSSurvivalMod.dll" Private="false" />
+    <Reference Include="$(VsGamePath)/Mods/VSEssentials.dll" Private="false" />
+  </ItemGroup>
+</Project>

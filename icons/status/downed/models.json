@@ -1,0 +1,14 @@
+{
+  "rescuable": [
+    "game:shapes/entity/humanoid/seraph.json",
+    "herbalinfusions/badge-boon.svg"
+  ],
+  "near-death": [
+    "game:shapes/entity/humanoid/seraph.json",
+    "herbalinfusions/badge-warning.svg"
+  ],
+  "passed-out": [
+    "game:shapes/entity/humanoid/seraph.json",
+    "herbalinfusions/drunk.svg"
+  ]
+}

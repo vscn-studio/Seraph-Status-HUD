@@ -1,0 +1,14 @@
+{
+  "type": "code",
+  "name": "Seraph Status HUD",
+  "modid": "seraphstatushud",
+  "version": "1.0.0",
+  "authors": ["HansJack"],
+  "description": "A shared status HUD with server-side synchronization for creature bleeding and environmental effects.",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "anemia": [
+    "survival:shapes/item/food/meat/red.json",
+    "survival:textures/item/food/meat/raw.png",
+    "icons/herbalinfusions/svg/badge-warning.svg#drawback"
+  ],
+  "bone-weakness": [
+    "survival:shapes/item/bone.json",
+    "survival:textures/block/creature/bone.png",
+    "icons/herbalinfusions/svg/badge-warning.svg#drawback"
+  ],
+  "dark-adaptation-close": [
+    "game:shapes/entity/humanoid/seraph.json#eyesroot"
+  ],
+  "dark-adaptation-open": [
+    "game:shapes/entity/humanoid/seraph.json#eyesroot"
+  ],
+  "ketosis": [
+    "survival:shapes/item/resource/fat.json",
+    "survival:textures/item/resource/fat.png",
+    "icons/herbalinfusions/svg/badge-warning.svg#drawback"
+  ]
+}

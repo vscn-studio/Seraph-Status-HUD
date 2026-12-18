@@ -1,4 +1,6 @@
-Icon compositions by HansJack. Source paths are recorded in models.json.
+Icon compositions by HansJack. See THIRD-PARTY-NOTICES/progressivebleeding/models.json
+in the release package for sources. The project's code license and the CC0
+dedication for the five hansjack icons do not cover these compositions.
 Game-derived art retains the rights of Anego Studios (Vintage Story 1.22.7)
 and the respective authors. Shared artwork from this HUD's Herbal Infusions
 set is credited in THIRD-PARTY-NOTICES/herbalinfusions/CREDITS.txt.

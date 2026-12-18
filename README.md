@@ -4,6 +4,8 @@
 
 [English](README_en.md) · [图标总览](icons/preview.png) · [API 文档](API.md)
 
+> Seraph Status HUD 是由玩家制作的非官方 Vintage Story 模组，与 Anego Studios 无隶属关系。Vintage Story 相关素材的权利归其原权利人所有。
+
 ## 安装
 
 将 `seraphstatushud-1.0.0.zip` 放入游戏数据目录下的 `Mods` 文件夹，无需解压。单人游戏只需安装一次。多人游戏中，服务端和所有客户端都需要安装同一版本。
@@ -55,4 +57,4 @@ Herbal Infusions 默认最多保留 3 种原料效果。达到上限后，新效
 
 本模组由 HansJack 开发。状态图标由 ch4Ver 和 HansJack 绘制。
 
-项目代码采用 [MIT 许可证](LICENSE)。图标、游戏衍生素材及其来源见[素材声明](ASSET-CREDITS.md)与[第三方许可](THIRD-PARTY-NOTICES)。发行包保留相应的版权声明。
+项目代码采用 [MIT 许可证](LICENSE)。CC0 1.0 仅适用于 HansJack 在指定图标中有权放弃权利的原创部分。游戏及第三方素材遵循各自的授权，详见[素材声明](ASSET-CREDITS.md)和[第三方许可](THIRD-PARTY-NOTICES)。

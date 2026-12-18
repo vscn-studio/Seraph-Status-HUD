@@ -19,6 +19,7 @@ try {
         "$($metadata.modid).dll" = $dll
         'modinfo.json' = (Join-Path $PSScriptRoot 'modinfo.json')
         'LICENSE' = (Join-Path $PSScriptRoot 'LICENSE')
+        'NOTICE.txt' = (Join-Path $PSScriptRoot 'NOTICE.txt')
     }
     foreach ($notice in 'CC0-1.0.txt','Status-Icons-MIT.txt') {
         $files["THIRD-PARTY-NOTICES/$notice"] = Join-Path $PSScriptRoot "THIRD-PARTY-NOTICES/$notice"

@@ -1,13 +1,18 @@
 Seraph Status HUD • Herbal Infusions icon set
 
 Item, animal, block and plant artwork is derived from Vintage Story 1.22.7
-by Anego Studios. The tankard and clay teapot designs, English effect names
-and stat labels come from Herbal Infusions 1.47.0 by Marge. The tankard and
-teapot use Vintage Story materials. See models.json for the source paths.
+by Anego Studios. The tankard and clay teapot designs come from Herbal
+Infusions 1.47.0, credited to Marge in that mod's modinfo.json. Both use
+Vintage Story materials. See models.json for the source paths.
+
+The HUD reads effect names and stat labels from the installed Herbal
+Infusions mod at runtime and supplies its own fallback text. Rights to
+third-party translations remain with their respective owners.
 
 The icons are 48 × 48 orthographic pixel illustrations with separate HUD
 markers. Their palette and warning signs follow the Seraph status icon
 style by ch4Ver (see THIRD-PARTY-NOTICES/Status-Icons-MIT.txt).
 The package contains no original model JSON or texture atlases.
 The source art remains the property of its respective creators. The
-project's MIT license applies to code and does not relicense that artwork.
+project's MIT license and the separate CC0 dedication for original
+contributions to the hansjack icons do not cover this artwork.

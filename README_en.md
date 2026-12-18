@@ -4,6 +4,8 @@
 
 [简体中文](README.md) · [Icon preview](icons/preview.png) · [API documentation](API.md)
 
+> Seraph Status HUD is an unofficial, fan-made Vintage Story mod. It is not affiliated with Anego Studios. All rights to Vintage Story materials remain with their respective owners.
+
 ## Installation
 
 Place `seraphstatushud-1.0.0.zip` in the `Mods` folder of your game data directory. Leave the file zipped. Install it once for singleplayer. For multiplayer, install the same version on the server and every client.
@@ -55,4 +57,4 @@ The build uses the included PNGs and writes `artifacts/seraphstatushud-1.0.0.zip
 
 HansJack developed the mod. Status icons are by ch4Ver and HansJack.
 
-Project code is licensed under the [MIT License](LICENSE). See [Asset Credits](ASSET-CREDITS.md) and [Third-Party Notices](THIRD-PARTY-NOTICES) for icon sources and licensing of game-derived artwork. The release package includes the applicable copyright notices.
+The [MIT License](LICENSE) covers the project code. CC0 1.0 applies only to the rights HansJack can waive in original contributions to the designated icons. Game and third-party materials retain their own terms. See [Asset Credits](ASSET-CREDITS.md) and [Third-Party Notices](THIRD-PARTY-NOTICES).

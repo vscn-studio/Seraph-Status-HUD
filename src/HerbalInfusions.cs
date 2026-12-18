@@ -18,6 +18,20 @@ internal static class HerbalInfusions
         "wood-kapok", "wood-larch", "round"
     ];
 
+    // Check both sources in the player's language before falling back to English.
+    private static string? Translate(string modKey, string hudKey, params object[] args)
+    {
+        string? Lookup(ITranslationService language)
+        {
+            var text = language.GetIfExists(ModId + ":" + modKey, args);
+            return string.IsNullOrWhiteSpace(text) ? language.GetIfExists(Prefix + hudKey, args) : text;
+        }
+
+        var current = Lang.CurrentLocale;
+        var result = Lookup(Lang.AvailableLanguages[current]);
+        return result ?? (current == Lang.DefaultLocale ? null : Lookup(Lang.AvailableLanguages[Lang.DefaultLocale]));
+    }
+
     internal static Icon[] Read(ITreeAttribute? buffs, double now, float intoxication = 0)
     {
         List<Icon>? active = null;
@@ -36,14 +50,15 @@ internal static class HerbalInfusions
             var minutes = Math.Ceiling((buff.GetDouble("until") - now) * 60 - 1e-8);
             if (!double.IsFinite(minutes) || minutes <= 0) continue;
 
-            var title = Lang.Get(Prefix + id);
+            var title = Translate("buff-" + id, id) ?? id;
             var stat = buff.GetString("stat")?.ToLowerInvariant();
             var value = buff.GetFloat("value");
             if (!string.IsNullOrEmpty(stat) && float.IsFinite(value))
             {
                 var amount = buff.GetBool("flat") ? value.ToString("+0.##;-0.##;0")
                     : (value * 100).ToString("+0.##;-0.##;0") + "%";
-                var change = Lang.GetIfExists(Prefix + "stat-" + stat, amount) ?? stat + " " + amount;
+                var key = "stat-" + stat;
+                var change = Translate(key, key, amount) ?? stat + " " + amount;
                 title += "\n" + change;
             }
             var tip = title + "\n" + Lang.Get(Prefix + "remaining", minutes);

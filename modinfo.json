@@ -4,7 +4,7 @@
   "modid": "seraphstatushud",
   "version": "1.0.0",
   "authors": ["HansJack"],
-  "description": "A shared status HUD with server-side synchronization for creature bleeding and environmental effects.",
+  "description": "An unofficial, fan-made Vintage Story HUD for player status, creature bleeding and environmental effects. Not affiliated with Anego Studios.",
   "side": "Universal",
   "requiredOnClient": true,
   "requiredOnServer": true,

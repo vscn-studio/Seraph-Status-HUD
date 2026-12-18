@@ -1,0 +1,11 @@
+Seraph Status HUD
+
+Seraph Status HUD 是由玩家制作的非官方 Vintage Story 模组，与 Anego Studios 无隶属关系。Vintage Story 相关素材的权利归其原权利人所有。
+
+项目根目录的 MIT 许可证适用于项目代码。CC0 1.0 仅适用于 hansjack 目录中五张状态图标里 HansJack 有权放弃权利的原创部分。游戏及其他模组的素材不在这两项授权范围内。ch4Ver 的图标及其标记另按作者的 MIT 许可证使用。
+
+Seraph Status HUD is an unofficial, fan-made Vintage Story mod. It is not affiliated with Anego Studios. All rights to Vintage Story materials remain with their respective owners.
+
+The root MIT license covers project code. CC0 1.0 applies only to rights HansJack can waive in original contributions to the five status icons in the hansjack directory. Neither grant covers game assets or artwork from other mods. The icons and markers by ch4Ver are separately licensed under MIT.
+
+See LICENSE, THIRD-PARTY-NOTICES/ and the COPYRIGHT.txt and attribution.json files under assets/seraphstatushud/textures/gui/status/ for details.

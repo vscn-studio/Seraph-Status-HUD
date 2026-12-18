@@ -1,11 +1,13 @@
 # 素材与授权 / Asset Credits and Licensing
 
-项目代码由 HansJack 编写，采用根目录 [MIT 许可证](LICENSE)。该许可证不改变第三方图片、模型和游戏衍生素材各自的权利或授权。
+Seraph Status HUD 是由玩家制作的非官方 Vintage Story 模组，与 Anego Studios 无隶属关系。Vintage Story 相关素材的权利归其原权利人所有。
+
+根目录的 [MIT 许可证](LICENSE)适用于项目代码。下列授权按素材来源分别适用，合成图标及[预览图](icons/preview.png)中的各部分保留各自的权利。中英文说明见 [NOTICE.txt](NOTICE.txt)。
 
 ## 状态图标
 
 - `icons/status/ch4Ver/` 中的原始状态图标由 ch4Ver 创作，依照 MIT 许可证使用。发行贴图及逐文件来源、SHA-256 校验值见 `assets/seraphstatushud/textures/gui/status/ch4ver/attribution.json`。完整许可证见 `THIRD-PARTY-NOTICES/Status-Icons-MIT.txt`。
-- `icons/status/HansJack/` 包含原创 SVG、Vintage Story 模型衍生图和参考 ch4Ver 的警告标记。只有 HansJack 原创部分依照 CC0 1.0 使用。贫血图使用游戏生红肉模型，骨骼支持不足图使用骨头模型，酮症图使用动物脂肪模型，暗适应图参考 Seraph 眼睛模型。逐图来源、授权与 SHA-256 信息见 `icons/status/HansJack/models.json` 及 `assets/seraphstatushud/textures/gui/status/hansjack/attribution.json`。许可文本见 `THIRD-PARTY-NOTICES/CC0-1.0.txt` 和 `Status-Icons-MIT.txt`。
+- [CC0 1.0](THIRD-PARTY-NOTICES/CC0-1.0.txt) 仅适用于 `icons/status/HansJack/` 下五张图标中 HansJack 有权放弃权利的原创部分。贫血、骨骼支持不足和酮症图标分别使用游戏的生红肉、骨头和动物脂肪模型。两张暗适应图标参考 Seraph 眼睛模型和配色。游戏素材及 ch4Ver 的警告标记均不在 CC0 范围内。详见[模型来源](icons/status/HansJack/models.json)和[逐图声明](assets/seraphstatushud/textures/gui/status/hansjack/attribution.json)。
 
 ## 四个模组的接入图标
 
@@ -20,7 +22,9 @@ HansJack 为以下模组制作了 15 张 48 × 48 图标。各目录的 `svg/` �
 
 ## Herbal Infusions 图标
 
-`icons/herbalinfusions/` 中的图标是 48 × 48 SVG 绘制稿及其 PNG 导出。部分外观参考 Vintage Story 1.22.7 的游戏物品、方块、植物和生物模型，酒杯和茶壶参考 Herbal Infusions 1.47.0 的模型与效果名称。模型路径和逐图参考来源列于 `icons/herbalinfusions/models.json`，署名说明见 `icons/herbalinfusions/CREDITS.txt`。
+`icons/herbalinfusions/` 中的图标是 48 × 48 SVG 绘制稿及其 PNG 导出。部分外观参考 Vintage Story 1.22.7 的游戏物品、方块、植物和生物模型。酒杯和茶壶参考 Herbal Infusions 1.47.0 的模型。详见[逐图来源](icons/herbalinfusions/models.json)和[素材署名](icons/herbalinfusions/CREDITS.txt)。
+
+效果名称和属性提示优先读取已安装的 Herbal Infusions 在当前语言下的译文。缺少译文时，HUD 会使用自己的本地化提示。运行时读取的第三方译文由原权利人保留权利。
 
 这些图标属于游戏衍生素材，分别受 Vintage Story 与相关素材作者的权利约束。项目 MIT 许可证不涵盖这些素材。发布包只包含导出的图标，不包含原版模型文件、纹理图集或 Herbal Infusions 模组代码。
 
